@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CB8FF"/>
+      <stop offset="35%" stop-color="#9B8BF4"/>
+      <stop offset="70%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#F0A0D0"/>
+    </linearGradient>
+    <linearGradient id="bagSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6495ED"/>
+      <stop offset="100%" stop-color="#9370DB"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.5)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bag side (3D depth) -->
+  <path d="M100,185 L80,420 Q78,450 108,455 L310,455 L330,185 Z" fill="url(#bagSide)" opacity="0.7"/>
+
+  <!-- Bag front -->
+  <rect x="120" y="170" width="280" height="280" rx="32" ry="32" fill="url(#bag)" transform="rotate(-5, 260, 310)"/>
+
+  <!-- Glass shine on bag -->
+  <path d="M145,195 Q150,175 175,175 L350,168 Q380,167 382,197 L370,280 Q280,240 145,260 Z" fill="url(#shine)" opacity="0.5"/>
+
+  <!-- Handle -->
+  <path d="M200,180 Q200,100 260,100 Q320,100 320,180" stroke="url(#bag)" stroke-width="22" fill="none" stroke-linecap="round"/>
+
+  <!-- Inner handle ring -->
+  <path d="M215,175 Q215,120 260,120 Q305,120 305,175" stroke="rgba(255,255,255,0.4)" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Letter A -->
+  <text x="255" y="380" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-weight="800" font-size="180" fill="white" transform="rotate(-5, 255, 340)">A</text>
+
+  <!-- Sparkle large (4-point star) -->
+  <path d="M370,95 L378,115 L398,123 L378,131 L370,151 L362,131 L342,123 L362,115 Z" fill="#FFBB55"/>
+
+  <!-- Sparkle small top -->
+  <path d="M340,70 L344,80 L354,84 L344,88 L340,98 L336,88 L326,84 L336,80 Z" fill="#FFCC77" opacity="0.8"/>
+
+  <!-- Sparkle small bottom -->
+  <path d="M405,145 L408,153 L416,156 L408,159 L405,167 L402,159 L394,156 L402,153 Z" fill="#FFCC77" opacity="0.7"/>
+</svg>
